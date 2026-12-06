@@ -1,6 +1,6 @@
 {
   "conversion": "opencc-js:cn2t+t2cn",
-  "corpusFileCount": 670,
+  "corpusFileCount": 671,
   "fonts": {
     "Roof Noto Sans SC": {
       "bytes": 2010132,
@@ -222,8 +222,8 @@
   },
   "siteCodePointCount": 6851,
   "siteCodePointSha256": "71ff6e87c5fe38ecf2097921426448cbd927cfd2620cb4bb1474c7210f981821",
-  "sourceCodePointCount": 5893,
-  "sourceCodePointSha256": "188efed6495893dd8b06fea635e34d69b7d698b73327d00b6ede472a2dd1b868",
+  "sourceCodePointCount": 5894,
+  "sourceCodePointSha256": "f49e5ce89935ac47d69769a5f1bb464b1b0a3203d97b86ee9c95447722bfaebb",
   "strategy": "chinese-site-corpus-opencc-closure-variable-pair-and-upright-zhuque-emphasis",
   "targetCodePointCount": 6851,
   "toolchainSha256": "b192f1da4344abea6d8568a33b15e3ecfb6d9f8242b22257639c7cf28d4424c3",
